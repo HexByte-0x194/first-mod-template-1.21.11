@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "first-mod",
+	"version": "${version}",
+	"name": "First mod",
+	"description": "This is my first mod, hopefully things turn out well, this is much more complicated than i thought it was going to be.",
+	"authors": [
+		"Xenox403"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/first-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.xenox.modid.FirstMod"
+		],
+		"fabric-datagen": [
+			"com.xenox.modid.FirstModDataGenerator"
+		],
+		"client": [
+			"com.xenox.modid.FirstModClient"
+		]
+	},
+	"mixins": [
+		"first-mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
